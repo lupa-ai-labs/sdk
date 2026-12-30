@@ -1,6 +1,8 @@
 # Lupa API for TypeScript
 
-Generate images and videos and upscale images with the [Lupa API](https://lupa.art/docs). No dependencies. Node 20 or newer, ESM and CommonJS.
+Generate images and videos and upscale images with the [Lupa API](https://api.lupa.art). No dependencies. Node 20 or newer, ESM and CommonJS.
+
+[Console](https://api.lupa.art) · [Documentation](https://lupa.art/docs)
 
 ```sh
 npm install @lupa-ai/api

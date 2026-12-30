@@ -4,7 +4,7 @@
   "description": "TypeScript SDK for the Lupa API: generate images and videos and upscale images.",
   "license": "MIT",
   "author": "Lupa AI",
-  "homepage": "https://lupa.art/docs",
+  "homepage": "https://api.lupa.art",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/lupa-ai-labs/sdk.git"
