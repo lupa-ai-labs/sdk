@@ -5,3 +5,7 @@ minimumReleaseAge: 20160
 
 allowBuilds:
   esbuild: true
+
+# Only vite (through vitest) uses it. Below 0.28.1: arbitrary file read in its dev server.
+overrides:
+  esbuild: 0.28.1
