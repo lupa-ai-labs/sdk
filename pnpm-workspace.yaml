@@ -1,0 +1,7 @@
+# Supply-chain rule: never install a version published less than 14 days ago
+# (20160 minutes), transitive dependencies included. Direct dependencies are
+# pinned to exact versions in package.json.
+minimumReleaseAge: 20160
+
+allowBuilds:
+  esbuild: true
